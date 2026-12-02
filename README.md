@@ -1,4 +1,4 @@
-# Hola, soy Johan Callejas
+# Hola, soy Johan Alejandro Callejas
 
 Soy aprendiz de **Análisis y Desarrollo de Software (ADSO)** en el **SENA**, en Colombia. Busco una empresa donde realizar mi **etapa práctica en modalidad remota**.
 
