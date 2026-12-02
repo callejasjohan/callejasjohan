@@ -6,9 +6,9 @@ Estoy al inicio de mi carrera y la mayor parte de mi experiencia viene del SENA 
 
 ## Programación y proyectos personales
 
-He programado en **Python**, **C++** y **JavaScript**, y uso **HTML** para estructurar páginas web. Quiero aprender a organizar mejor el código cuando un proyecto crece, a encontrar fallos y a mantener el software con el tiempo.
+Yo uso Python, C++ y JavaScript para programar y HTML para estructurar páginas web. Quiero aprender a detectar fallos y organizar mi código para que sea más fácil de mantener cuando un proyecto crece.
 
-En mi tiempo libre creo **pequeños videojuegos**. Me gusta pasar de una idea a algo que puedo jugar. Al probarlo descubro qué se entiende, qué se siente raro y qué me gustaría ajustar en el código.
+En mi tiempo libre creo **pequeños videojuegos**. Me gusta pasar de una idea a algo que puedo jugar. Cuando pruebo uno de mis juegos, me doy cuenta de qué partes se entienden bien y cuáles quiero ajustar en el código.
 
 ## Mi proyecto de formación
 
