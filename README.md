@@ -2,7 +2,13 @@
 
 Soy aprendiz de **Análisis y Desarrollo de Software (ADSO)** en el **SENA**, en Colombia. Busco una empresa donde realizar mi **etapa práctica en modalidad remota**.
 
-Estoy empezando mi camino en el desarrollo de software. Mi experiencia es principalmente académica y, hasta ahora, lo que más me ha interesado es entender qué necesita una persona antes de decidir cómo debería funcionar una aplicación.
+Estoy al inicio de mi carrera y la mayor parte de mi experiencia viene del SENA y de proyectos personales. Me interesa entender qué necesita una persona antes de decidir cómo debería funcionar una aplicación.
+
+## Programación y proyectos personales
+
+He programado en **Python**, **C++** y **JavaScript**, y uso **HTML** para estructurar páginas web. Quiero aprender a organizar mejor el código cuando un proyecto crece, a encontrar fallos y a mantener el software con el tiempo.
+
+En mi tiempo libre creo **pequeños videojuegos**. Me gusta pasar de una idea a algo que puedo jugar. Al probarlo descubro qué se entiende, qué se siente raro y qué me gustaría ajustar en el código.
 
 ## Mi proyecto de formación
 
